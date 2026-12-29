@@ -506,6 +506,7 @@ See [plaintextaccounting.org](https://plaintextaccounting.org) for a great overv
 - [Jimmy](https://github.com/marph91/jimmy) - Convert various note formats to markdown.
 - [mq](https://github.com/harehare/mq) - Jq-like markdown processor.
 - [mcat](https://github.com/Skardyy/mcat) - Markdown, images, video, and document viewer.
+- [markitdown-rattle](https://github.com/apenugon/markitdown-rattle) - Zero-Python, formally verified converter from DOCX, XLSX, PPTX, HTML, CSV, and PDF to Markdown (399 KB static binary + native MCP server).
 
 ### Security
 
